@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 377｜Colour-Band Doodle Row: keeps the photograph and turns the design into a European naive picture-book doodle on a high-key warm cream ground. It distils the photo's subject, objects and scene imagery and personifies them as exaggerated, distorted naive little characters lined up shoulder to shoulder along a low horizon, drawn with a wobbly free single line, partial coloured-pencil fills and colour patches slipping off-register past their outlines. A full-width, full-bleed hard-edged flat colour band cuts across the bottom so only their upper halves show, raising the photo's main colour to full saturation with small primary-colour accents, vast blank headroom above, no decorations and no lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-377 or asks for a naive picture-book doodle row or colour-band characters from a photo.",
+  "short_description": "色带半身涂鸦：把照片主体和物件画成一排稚拙小角色，只从底边纯色色带露出上半截",
+  "zh-CN": {
+    "name": "色带半身涂鸦",
+    "tagline": "把照片里的主体、物件和场景画成一排稚拙小角色，从底边纯色色带露出上半截。",
+    "look": "照片里的主体、物件和场景意象会被提炼出来，拟人化为一群夸张变形的稚拙小角色，沿低地平线并肩排开。画面铺着高调暖奶油色底色，用颤抖自由的单线勾勒角色，局部用彩铅填色，色块刻意错位溢出线框，底部一条满宽出血、边缘利落的平涂色带横切画面，让小角色只露出上半截；色相随照片变化，底边色带取照片主色并提到高纯度，与暖奶油底色拉开强明度对比，再点缀小面积原色跳色，色彩洁净明亮，带着明朗俏皮的绘本气息。角色群居中横排在底边，疏密错落保持横向均衡，重心沉在最下方，只占底边窄窄一条且不碰左右边缘；上方天头是大片连续空白，远多于画，空白处不添任何装饰，整幅设计也不配任何文字。",
+    "traits": [
+      "底边满宽饱和色带",
+      "只露上半截的稚拙群像",
+      "颤抖单线与错位彩铅",
+      "暖奶油色大片留白",
+      "小面积原色跳色",
+      "设计里没有文字"
+    ],
+    "good": [
+      "多人或多只动物并排的日常照：一起跳跃的朋友、泳池边并排聊天的人、排成一排的小狗",
+      "带有几件清晰物件或小景的照片：海边一排彩色小屋、架子上的绿植与相机、叠在一起的马卡龙",
+      "主色鲜明、元素轻松活泼的风景或旅行照：草坡上的绵羊、田间的向日葵、码头的彩色小船"
+    ],
+    "poor": [
+      "需要写实还原人物相貌、精密机械结构或真实光影质感的照片，所有形象都会被夸张变形并拟人化",
+      "想要把主体画满整张画面、露出完整全身，或在空白处加星点花纹装饰的需求，角色只在底边露上半截且上方大片留白",
+      "希望画面深沉低饱和，或在设计里写标题、日期或短句的需求，这里保持明朗高调暖底与饱和色带，且不配任何文字"
+    ]
+  },
+  "en": {
+    "name": "Colour-Band Doodle Row",
+    "tagline": "Turns your photo's subjects and objects into a row of naive doodles peeking above a bold bottom colour band.",
+    "look": "The photo's subject, objects and scene imagery are distilled and personified as a row of exaggerated, distorted naive little characters lined up shoulder to shoulder along a low horizon. Drawn on a high-key warm cream ground with a wobbly free single line, partial coloured-pencil fills and colour patches slipping off-register past their outlines, the characters are cut across the bottom by a full-width, full-bleed hard-edged flat colour band so only their upper halves show. Hues shift with the photo, the band lifting the photo's main colour to full saturation for strong light-dark contrast against the warm cream ground, accented with small touches of pure primary colour so the palette stays clean, bright and playful. The row sits centred along the bottom edge, loose and dense in turn for horizontal balance, touching neither side and sinking all weight to the foot of the frame; above it stretches a vast continuous empty field far larger than the drawing, with nothing decorative added and no lettering anywhere.",
+    "traits": [
+      "Full-width saturated bottom band",
+      "Upper-half naive character row",
+      "Wobbly line and off-register pencil",
+      "Vast warm cream headroom",
+      "Small primary-colour accents",
+      "No lettering in the design"
+    ],
+    "good": [
+      "People or animals lined up side by side: friends jumping on a beach, friends leaning at a pool edge, dogs sitting in a row",
+      "Photos with several clear objects or small scenes: colourful beach huts, potted plants and a camera on shelves, stacked macarons",
+      "Lively scenes with a strong main colour: grazing sheep on a green slope, bright sunflowers in a field, painted boats at a pier"
+    ],
+    "poor": [
+      "Photos that need faithful facial likeness, fine mechanical detail or realistic lighting, since everything is exaggerated and personified",
+      "Requests to fill the frame, show full-length figures or scatter decorative motifs across the empty sky, since characters stay a narrow bottom strip below vast blank space",
+      "Requests for a dark muted mood or for titles, dates or captions, since the design locks a bright warm cream ground with a saturated band and includes no words"
+    ]
+  },
+  "ja": {
+    "name": "色帯の半身らくがき",
+    "tagline": "写真の人物や物をゆかいな小キャラクターに擬人化し、下端の鮮やかな色帯から上半身だけのぞかせます。",
+    "look": "写真に写る主役や小物、風景の要素を抜き出し、誇張してデフォルメした素朴な小さなキャラクターへと擬人化して、低い地平線に沿って肩を並べて配置します。明るく温かみのあるクリーム色の地に、揺れる自由な一本線と部分的な色鉛筆の塗り、輪郭から少しずれてはみ出す色面で描き、画面の下端を端から端まで裁ち落とすくっきりした平塗りの色帯で横切ることで、キャラクターは上半身だけを見せます。色合いは写真に合わせて変わり、下端の色帯には写真の主色を鮮やかな純色まで引き上げて明るい暖色の地と強い明度差をつくり、小さな原色の差し色を添えて、清々しく陽気で無邪気な印象にまとめます。キャラクターの列は下辺の中央に疎密をつけながら横一列に収まり、左右の縁には触れず重心を底へ沈め、上の空間は絵よりはるかに広いひと続きの余白のまま飾りも文字も一切入れません。",
+    "traits": [
+      "下端いっぱいの鮮やかな色帯",
+      "上半身だけの素朴なキャラクター列",
+      "揺れる一本線とずれた色鉛筆",
+      "クリーム色の広い上部余白",
+      "小さな原色の差し色",
+      "文字を一切入れない画面"
+    ],
+    "good": [
+      "人や動物が横並びに写る日常写真：浜辺で跳ねる友人たち、プールサイドで並ぶ人々、一列に座る犬たち",
+      "はっきりした物や小さな風景が並ぶ写真：カラフルな海辺の小屋、棚の上の鉢植えとカメラ、積み重なったマカロン",
+      "主色が鮮やかで軽やかな風景や旅の写真：草原の羊の群れ、畑のひまわり、桟橋のカラフルな小舟"
+    ],
+    "poor": [
+      "顔のそっくりな再現や精密な機械構造、写実的な光影を求める写真（すべて誇張して擬人化されます）",
+      "画面いっぱいに全身を描きたい、または上の空白に星や模様を散らしたい場合（下辺の細い帯に上半身だけ収まり、上部は大きく空きます）",
+      "落ち着いた暗い色調や、見出し・日付・言葉を入れたい場合（明るい暖色地と鮮やかな色帯の組み合わせで文字は入りません）"
+    ]
+  },
+  "ko": {
+    "name": "색띠 반신 낙서",
+    "tagline": "사진 속 인물과 사물을 익살스러운 작은 캐릭터로 의인화해 아래쪽 선명한 색띠 위로 상반신만 내밉니다.",
+    "look": "사진 속 주체와 물건, 풍경의 이미지를 뽑아내 과장되고 엉뚱하게 변형한 소박한 작은 캐릭터들로 의인화하고, 낮은 지평선을 따라 나란히 세웁니다. 밝고 따뜻한 크림색 바탕 위에 흔들리는 자유로운 외선과 부분적인 색연필 채색, 윤곽선 밖으로 살짝 어긋나 번지는 색면으로 그리며, 화면 맨 아래를 끝에서 끝까지 가로지르는 또렷한 평칠 색띠가 몸을 잘라 캐릭터들이 상반신만 드러냅니다. 색상은 사진에 따라 달라지며 아래 색띠는 사진의 주색을 높은 채도로 끌어올려 밝은 크림색 바탕과 강한 명도 대비를 이루고, 작은 원색 포인트가 더해져 맑고 경쾌하며 천진난만한 느낌을 줍니다. 캐릭터 무리는 아래쪽 가운데에 성글고 빽빽한 리듬으로 가로 균형을 맞추며 좌우 가장자리에 닿지 않게 좁은 띠로 가라앉고, 위쪽에는 그림보다 훨씬 넓은 빈 크림색 여백이 끊김 없이 펼쳐지며 장식도 글자도 전혀 넣지 않습니다.",
+    "traits": [
+      "아래쪽을 가로지르는 선명한 색띠",
+      "상반신만 보이는 소박한 캐릭터 행렬",
+      "흔들리는 외선과 어긋난 색연필",
+      "따뜻한 크림색의 넓은 위쪽 여백",
+      "작은 원색 포인트",
+      "글자가 없는 화면"
+    ],
+    "good": [
+      "사람이나 동물이 나란히 선 일상 사진: 해변에서 뛰는 친구들, 수영장 가장자리에 기대어 선 사람들, 줄지어 앉은 강아지들",
+      "분명한 물건이나 작은 풍경이 모인 사진: 알록달록한 해변 오두막, 선반 위 화분과 카메라, 쌓아 올린 마카롱",
+      "주색이 뚜렷하고 경쾌한 풍경·여행 사진: 풀밭의 양 떼, 밭의 해바라기, 부두의 알록달록한 작은 배"
+    ],
+    "poor": [
+      "인물의 사실적인 닮음이나 정밀한 기계 구조, 실제 같은 빛과 질감을 살려야 하는 사진(모든 대상이 과장되고 의인화됩니다)",
+      "전신을 다 그리거나 화면을 가득 채우고, 빈 여백에 별이나 무늬를 꾸미고 싶은 경우(아래쪽 좁은 띠에 상반신만 나오며 위는 넓게 비웁니다)",
+      "어둡고 차분한 저채도 분위기나 제목·날짜·문구를 넣고 싶은 경우(밝은 크림색 바탕과 선명한 색띠를 유지하며 글자는 넣지 않습니다)"
+    ]
+  },
+  "ar": {
+    "name": "رسوم شريط اللون النصفية",
+    "tagline": "يحوّل الأشخاص والأشياء في صورتك إلى صفّ من الشخصيات العفوية المرحة تطلّ بنصفها العلوي فوق شريط لوني ساطع في الأسفل.",
+    "look": "يُستخلص العنصر الرئيس والأشياء ومفردات المشهد في الصورة لتُجسَّد في هيئة حشد من الشخصيات الصغيرة الساذجة المبالَغ في نسبها، مصطفّةً كتفاً إلى كتف على خط أفق منخفض. تُرسم فوق أرضية كريمية دافئة فاتحة بخط مفرد حرّ مرتجف وتلوين جزئي بأقلام الخشب وبقع لونية تنزاح قليلاً خارج الحدود، بينما يقطع أسفل اللوحة شريط لوني مسطّح حادّ الحواف يمتدّ بعرض الإطار كاملاً فلا يظهر من الشخصيات سوى نصفها العلوي. تتبدّل الألوان تبعاً للصورة، إذ يرفع الشريط اللون السائد فيها إلى تشبّع كامل ليصنع تبايناً ضوئياً قوياً مع الأرضية الكريمية الفاتحة، مع لمسات صغيرة من الألوان الأساسية الصافية تضفي صفاءً وبهجة وبراءة. يتوسّط صفّ الشخصيات الحافة السفلية بتوازن أفقي يجمع بين الكثافة والتباعد من دون أن يلامس الجانبين، فيثقل الوزن في الأسفل، وتعلوه مساحة فارغة متصلة أوسع بكثير من الرسم بلا أي زخارف وبلا أي نص أو حروف.",
+    "traits": [
+      "شريط لوني ساطع بعرض الأسفل",
+      "صفّ شخصيات عفوية بنصفها العلوي",
+      "خط مرتجف وتلوين خشبي منزاح",
+      "مساحة كريمية دافئة واسعة في الأعلى",
+      "لمسات صغيرة من الألوان الأساسية",
+      "تصميم خالٍ تماماً من الكتابة"
+    ],
+    "good": [
+      "صور أشخاص أو حيوانات مصطفّة جنباً إلى جنب: أصدقاء يقفزون على الشاطئ، أصدقاء على حافة مسبح، كلاب تجلس في صفّ",
+      "صور تضمّ عدداً من الأشياء الواضحة أو المشاهد الصغيرة: أكواخ شاطئية ملوّنة، أصص نباتات وكاميرا على رفوف، قطع ماكارون مرصوصة",
+      "مشاهد مبهجة ذات لون سائد واضح: أغنام على منحدر أخضر، أزهار دوّار الشمس في حقل، قوارب خشبية ملوّنة عند رصيف"
+    ],
+    "poor": [
+      "الصور التي تتطلّب مطابقة واقعية لملامح الوجوه أو تفاصيل آلية دقيقة أو إضاءة طبيعية، إذ تتحوّل جميع العناصر إلى شخصيات مبالَغ فيها",
+      "الرغبة في ملء الإطار أو إظهار الأجساد كاملة أو إضافة زخارف في الفراغ العلوي، فالشخصيات تبقى شريطاً ضيقاً في الأسفل تحت فراغ واسع",
+      "طلب طابع داكن هادئ أو إضافة عناوين أو تواريخ أو عبارات، إذ يعتمد التصميم على أرضية فاتحة وشريط مشبع من دون أي كلمات"
+    ]
+  }
+}
