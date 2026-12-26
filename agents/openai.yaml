@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 377"
-  short_description: "色带半身涂鸦：把照片主体和物件画成一排稚拙小角色，只从底边纯色色带露出上半截"
+  short_description: "鲜亮横带小队·彩铅错位填色·儿童信纸：把照片主体和物件画成一排稚拙小角色，只从底边纯色色带露出上半截"
   default_prompt: "Use $xxd-panel-377 to turn my photo into Colour-Band Doodle Row artwork."
